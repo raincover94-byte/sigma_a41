@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tim Inti • SIGMA A'41</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:linear-gradient(to bottom,#eef3ff,#f8f9ff);
+      overflow-x:hidden;
+      color:#222;
+    }
+
+    header{
+      width:100%;
+      position:fixed;
+      top:0;
+      z-index:999;
+      background:rgba(255,255,255,0.85);
+      backdrop-filter:blur(12px);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 25px;
+      box-shadow:0 2px 15px rgba(0,0,0,0.06);
+    }
+
+    .back{
+      text-decoration:none;
+      color:#102a71;
+      font-weight:600;
+    }
+
+    header h1{
+      color:#102a71;
+      font-size:22px;
+    }
+
+    .hero{
+      margin-top:95px;
+      padding:40px 25px;
+      text-align:center;
+    }
+
+    .hero h2{
+      font-size:48px;
+      color:#102a71;
+      margin-bottom:10px;
+    }
+
+    .hero p{
+      color:#666;
+      font-size:16px;
+    }
+
+    .leader-card{
+      width:90%;
+      max-width:420px;
+      margin:40px auto;
+      background:rgba(255,255,255,0.75);
+      backdrop-filter:blur(14px);
+      border-radius:35px;
+      overflow:hidden;
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+      transition:0.4s;
+      animation:fadeUp 1s ease;
+    }
+
+    .leader-card:hover{
+      transform:translateY(-8px);
+    }
+
+    .leader-card img{
+      width:100%;
+      aspect-ratio:1/1;
+      object-fit:cover;
+    }
+
+    .leader-content{
+      padding:28px;
+      text-align:center;
+    }
+
+    .leader-content h4{
+      color:#6d7eb3;
+      margin-bottom:8px;
+      font-weight:500;
+    }
+
+    .leader-content h2{
+      color:#102a71;
+      font-size:30px;
+      margin-bottom:15px;
+    }
+
+    .leader-content p{
+      color:#555;
+      line-height:1.8;
+      font-size:15px;
+    }
+
+    .container{
+      padding:10px 25px 70px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.75);
+      backdrop-filter:blur(14px);
+      border-radius:30px;
+      overflow:hidden;
+      box-shadow:0 8px 25px rgba(0,0,0,0.08);
+      transition:0.4s;
+      animation:fadeUp 1s ease;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card img{
+      width:100%;
+      aspect-ratio:1/1;
+      object-fit:cover;
+      transition:0.5s;
+    }
+
+    .card:hover img{
+      transform:scale(1.05);
+    }
+
+    .content{
+      padding:25px;
+      text-align:center;
+    }
+
+    .content h4{
+      color:#6d7eb3;
+      margin-bottom:8px;
+      font-weight:500;
+    }
+
+    .content h3{
+      color:#102a71;
+      font-size:24px;
+      margin-bottom:12px;
+    }
+
+    .content p{
+      color:#555;
+      line-height:1.8;
+      font-size:14px;
+    }
+
+    .proker{
+      padding:20px 25px 80px;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:38px;
+      color:#102a71;
+      margin-bottom:35px;
+    }
+
+    .proker-box{
+      background:white;
+      border-radius:30px;
+      padding:30px;
+      box-shadow:0 8px 25px rgba(0,0,0,0.08);
+      line-height:2;
+    }
+
+    .proker-box h3{
+      color:#102a71;
+      margin-bottom:20px;
+      font-size:26px;
+    }
+
+    .proker-box p{
+      color:#555;
+    }
+
+    footer{
+      background:#102a71;
+      color:white;
+      text-align:center;
+      padding:35px;
+      margin-top:30px;
+    }
+
+    @keyframes fadeUp{
+
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+
+    }
+
+    @media(max-width:768px){
+
+      .hero h2{
+        font-size:38px;
+      }
+
+      .section-title{
+        font-size:30px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+
+    <a href="index.html" class="back">← Kembali</a>
+
+    <h1>TIM INTI</h1>
+
+  </header>
+
+  <section class="hero">
+
+    <h2> Inti SIGMA A'41</h2>
+
+    <p>
+      OSIS SMP Negeri 5 Cimahi
+    </p>
+
+  </section>
+
+  <!-- KETUA -->
+
+  <div class="leader-card">
+
+    <img src="felly.jpg">
+
+    <div class="leader-content">
+
+      <h4>Ketua OSIS</h4>
+
+      <h2>Felly Siti Nur Fadilah</h2>
+
+      <p>
+      </p>
+      
+    </div>
+
+  </div>
+
+  <!-- GRID -->
+
+  <section class="container">
+
+    <!-- WAKET 1 -->
+
+    <div class="card">
+
+      <img src="hikari.jpg">
+
+      <div class="content">
+
+        <h4>Wakil Ketua 1</h4>
+
+        <h3>Hikari Julio Muslim</h3>
+
+        <p>
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- WAKET 2 -->
+
+    <div class="card">
+
+      <img src="keyla.jpg">
+
+      <div class="content">
+
+        <h4>Wakil Ketua 2</h4>
+
+        <h3>Keyla Maharani Samdani</h3>
+
+        <p>
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- SEKRE 1 -->
+
+    <div class="card">
+
+      <img src="jihan.jpg">
+
+      <div class="content">
+
+        <h4>Sekretaris 1</h4>
+
+        <h3>Jihan Chika Abiansyah</h3>
+
+        <p>
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- SEKRE 2 -->
+
+    <div class="card">
+
+      <img src="bevan.jpg">
+
+      <div class="content">
+
+        <h4>Sekretaris 2</h4>
+
+        <h3>M. Agfa Bevan Munyardazi</h3>
+
+        <p>
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- BENDA 1 -->
+
+    <div class="card">
+
+      <img src="sahla.jpg">
+
+      <div class="content">
+
+        <h4>Bendahara 1</h4>
+
+        <h3>Sahla Filza Shakira</h3>
+
+        <p>
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- BENDA 2 -->
+
+    <div class="card">
+
+      <img src="anggia.jpg">
+
+      <div class="content">
+
+        <h4>Bendahara 2</h4>
+
+        <h3>Anggia Citra Nur Fallah</h3>
+
+        <p>
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+  
+  <footer>
+
+    © 2026 SIGMA A'41 • OSIS SMP Negeri 5 Cimahi
+
+  </footer>
+
+</body>
+</html>

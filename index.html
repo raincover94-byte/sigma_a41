@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SIGMA A'41</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#f4f7ff;
+      overflow-x:hidden;
+      color:#222;
+    }
+
+    header{
+      position:fixed;
+      top:0;
+      width:100%;
+      background:rgba(255,255,255,0.95);
+      backdrop-filter:blur(10px);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 28px;
+      z-index:999;
+      box-shadow:0 2px 15px rgba(0,0,0,0.06);
+    }
+
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .logo img{
+      width:48px;
+    }
+
+    .logo-text h1{
+      font-size:22px;
+      color:#102a71;
+      font-weight:700;
+    }
+
+    .logo-text p{
+      font-size:12px;
+      color:#666;
+    }
+
+    .menu{
+      font-size:30px;
+      cursor:pointer;
+      color:#102a71;
+    }
+
+    .hero{
+      margin-top:90px;
+      padding:30px;
+      text-align:center;
+    }
+
+    .hero img{
+      width:100%;
+      height:320px;
+      object-fit:cover;
+      border-radius:30px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .hero h2{
+      margin-top:28px;
+      font-size:52px;
+      color:#102a71;
+      font-weight:700;
+    }
+
+    .hero p{
+      margin-top:12px;
+      color:#666;
+      font-size:17px;
+    }
+
+    .hero button{
+      margin-top:28px;
+      padding:15px 30px;
+      border:none;
+      border-radius:16px;
+      background:#102a71;
+      color:white;
+      font-size:15px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .hero button:hover{
+      transform:scale(1.05);
+      background:#173b9e;
+    }
+
+    section{
+      padding:70px 25px;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:38px;
+      margin-bottom:35px;
+      color:#102a71;
+      font-weight:700;
+    }
+
+    .about-card{
+      background:white;
+      padding:30px;
+      border-radius:28px;
+      box-shadow:0 5px 25px rgba(0,0,0,0.08);
+      line-height:1.9;
+      font-size:15px;
+    }
+
+    .visi-misi{
+      display:grid;
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:28px;
+      box-shadow:0 5px 25px rgba(0,0,0,0.08);
+    }
+
+    .card h3{
+      margin-bottom:18px;
+      color:#102a71;
+      font-size:24px;
+    }
+
+    .card p{
+      line-height:1.9;
+      color:#444;
+    }
+
+    .sekbid-container{
+      display:flex;
+      flex-direction:column;
+      gap:28px;
+    }
+
+    .sekbid{
+      position:relative;
+      height:220px;
+      overflow:hidden;
+      border-radius:32px;
+      cursor:pointer;
+      transition:0.4s;
+    }
+
+    .sekbid:hover{
+      transform:translateY(-6px);
+    }
+
+    .sekbid img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      filter:brightness(55%);
+      transition:0.5s;
+    }
+
+    .sekbid:hover img{
+      transform:scale(1.05);
+    }
+
+    .overlay{
+      position:absolute;
+      inset:0;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .overlay h2{
+      font-size:42px;
+      margin-bottom:8px;
+      font-weight:700;
+    }
+
+    .overlay p{
+      font-size:17px;
+      max-width:320px;
+    }
+
+    footer{
+      background:#102a71;
+      color:white;
+      text-align:center;
+      padding:40px 20px;
+      margin-top:40px;
+    }
+
+    footer h2{
+      margin-bottom:10px;
+    }
+
+    footer p{
+      color:#d7def5;
+      font-size:14px;
+    }
+
+    @media(max-width:768px){
+
+      .hero h2{
+        font-size:38px;
+      }
+
+      .section-title{
+        font-size:30px;
+      }
+
+      .overlay h2{
+        font-size:34px;
+      }
+
+      .overlay p{
+        font-size:15px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">
+
+      <img src="osis.jpg">
+
+      <div class="logo-text">
+        <h1>SIGMA A'41</h1>
+        <p>OSIS SMP Negeri 5 Cimahi</p>
+      </div>
+
+    </div>
+
+    <div class="menu">☰</div>
+
+  </header>
+
+  <section class="hero">
+
+    <img src="sigma.jpg">
+
+    <h2>SIGMA A'41</h2>
+
+    <p>
+      SIGMA! SIGMA! LUAR BIASA!
+    </p>
+
+  </section>
+
+  <section>
+
+    <h1 class="section-title">LATAR BELAKANG</h1>
+
+    <div class="about-card">
+
+      OSIS SIGMA A'41 merupakan organisasi siswa
+      SMP Negeri 5 Cimahi yang menjadi wadah
+      pengembangan karakter, kreativitas,
+      kepemimpinan, solidaritas, serta aspirasi siswa
+      dalam menciptakan lingkungan sekolah yang aktif,
+      inovatif, dan penuh semangat kebersamaan.
+
+    </div>
+
+  </section>
+
+  <section>
+
+    <h1 class="section-title">Visi & Misi</h1>
+
+    <div class="visi-misi">
+
+      <div class="card">
+
+        <h3>Visi</h3>
+
+        <p>
+          Mewujudkan OSIS SMPN 5 Cimahi sebagai kunci
+          terciptanya lingkungan sekolah yang kreatif,
+          inovatif, peduli lingkungan, berempati,
+          serta berjiwa kepemimpinan.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Misi</h3>
+
+        <p>
+          1. Menegaskan pengurus OSIS agar bertanggung jawab serta mampu menjadi teladan yang baik bagi seluruh siswa.
+          <br><br>
+
+          2. Mengembangkan bakat dan potensi siswa melalui kegiatan yang positif dan bermanfaat.
+          <br><br>
+
+          3. Menciptakan lingkungan sekolah yang bersih, nyaman, dan tentram.
+          <br><br>
+
+          4. Menjadikan OSIS sebagai wadah aspirasi siswa serta menumbuhkan sikap empati dan etika dalam kehidupan sekolah.
+          <br><br>
+
+          5. Menjaga dan mengevaluasi keberlanjutan program OSIS yang positif dan bermanfaat.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="sekbid">
+
+    <h1 class="section-title">Tim Inti & Seksi Bidang</h1>
+
+    <div class="sekbid-container">
+
+      <!-- TIM INTI -->
+
+      <div class="sekbid" onclick="location.href='Inti.html'">
+
+        <img src="timinti.jpg">
+
+        <div class="overlay">
+          <h2>TIM INTI</h2>
+        </div>
+
+      </div>
+
+      <!-- SEKBID 1 -->
+
+      <div class="sekbid" onclick="location.href='sekbid1.html'">
+
+        <img src="sekbid1.jpg">
+
+        <div class="overlay">
+          <h2>SEKBID 1</h2>
+        </div>
+      </div>
+
+      <!-- SEKBID 2 -->
+
+      <div class="sekbid" onclick="location.href='sekbid2.html'">
+
+        <img src="sekbid2.jpg">
+
+        <div class="overlay">
+          <h2>SEKBID 2</h2>
+        </div>
+
+      </div>
+
+      <!-- SEKBID 3 -->
+
+      <div class="sekbid" onclick="location.href='sekbid3.html'">
+
+        <img src="sekbid3.jpg">
+
+        <div class="overlay">
+          <h2>SEKBID 3</h2>
+        </div>
+
+      </div>
+
+      <!-- SEKBID 4 -->
+
+      <div class="sekbid" onclick="location.href='sekbid4.html'">
+
+        <img src="sekbid4.jpg">
+
+        <div class="overlay">
+          <h2>SEKBID 4</h2>
+        </div>
+
+      </div>
+
+      <!-- SEKBID 5 -->
+
+      <div class="sekbid" onclick="location.href='sekbid5.html'">
+
+        <img src="sekbid5.jpg">
+
+        <div class="overlay">
+          <h2>SEKBID 5</h2>
+        </div>
+
+      </div>
+
+      <!-- SEKBID 6 -->
+
+     <div class="sekbid" onclick="location.href='sekbid6.html'">
+
+        <img src="sekbid6.jpg">
+
+        <div class="overlay">
+          <h2>SEKBID 6</h2>
+        </div>
+
+      </div>
+
+      <!-- SEKBID 7 -->
+
+      <div class="sekbid" onclick="location.href='sekbid7.html'">
+
+        <img src="sekbid7.jpg">
+
+        <div class="overlay">
+          <h2>SEKBID 7</h2>
+        </div>
+
+      </div>
+
+      <!-- SEKBID 8 -->
+
+      <div class="sekbid" onclick="location.href='sekbid8.html'">
+
+        <img src="sekbid8.jpg">
+
+        <div class="overlay">
+          <h2>SEKBID 8</h2>
+        </div>
+
+      </div>
+
+      <!-- SEKBID 9 -->
+
+      <div class="sekbid" onclick="location.href='sekbid9.html'">
+
+        <img src="sekbid9.jpg">
+
+        <div class="overlay">
+          <h2>SEKBID 9</h2>
+        </div>
+
+      </div>
+
+      <!-- SEKBID 10 -->
+
+      <div class="sekbid" onclick="location.href='sekbid10.html'">
+
+        <img src="sekbid10.jpg">
+
+        <div class="overlay">
+          <h2>SEKBID 10</h2>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    <h2>SIGMA A'41</h2>
+
+    <p>
+      OSIS SMP Negeri 5 Cimahi • 2026
+    </p>
+
+  </footer>
+
+</body>
+</html>
